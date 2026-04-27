@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Request Appointment - Kelina Hospital</title>
+  <link rel="stylesheet" href="style.css">
+   <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body class="request">
+
+  <header class="header">
+    <div class="logo">
+    <div class="logic">
+        <div class="logo-spin">
+          <img src="kimg/logo.png" alt="">
+        </div>
+        <div class="logim">
+          <div class="logo-text">Kelina Hospital</div>
+          <div class="logo-subtext">Minimal Access Surgery</div>
+        </div>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="aboutus.html">About Us</a>
+      <a href="service.html">Services</a>
+      <a href="contactus.html">Contact Us</a>
+    </nav>
+  </header>
+
+  <section class="appointment" data-aos="zoom-in">
+    <h1>Request an Appointment</h1>
+    <p>Please fill the form below and we’ll get back to you.</p>
+
+    <form>
+      <label>Full Name</label>
+      <input type="text" placeholder="Enter your name" required>
+
+      <label>Email</label>
+      <input type="email" placeholder="Enter your email" required>
+
+      <label>Phone Number</label>
+      <input type="tel" placeholder="Enter your phone number" required>
+
+      <label>Preferred Date</label>
+      <input type="date" required>
+
+      <label>Department</label>
+      <select required>
+        <option value="">Select Department</option>
+        <option>Surgery</option>
+        <option>Consultation</option>
+        <option>Laboratory</option>
+      </select>
+
+      <label>Message</label>
+      <textarea placeholder="Describe your issue"></textarea>
+
+      <button type="submit" class="btn primary">Submit</button>
+    </form>
+  </section>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true
+  });
+</script>
+
+</body>
+</html>
